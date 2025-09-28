@@ -8,9 +8,9 @@ Tujuannya adalah membuat tampilan form login yang rapi dan mudah dipakai.
 # Struktur Folder
 
 Login/
-├── Index.html → halaman utama (UI Login)
-├── Login.css → file style untuk tampilan
-└── Login.js → script untuk interaksi
+├── index.html → halaman utama (UI Login)
+├── index.css → file style untuk tampilan
+└── index.js → script untuk interaksi
 └── READMD.md
 
 ---
